@@ -1,2 +1,32 @@
-# forbidden-critical-exponents-companion
-Research companion for forbidden critical exponents and observation budgets in noisy harmonic prediction.
+# Forbidden Critical Exponents
+## Research Companion
+
+Companion to Atsuo Sadahiro,
+*Forbidden Critical Exponents and Observation Budgets in Noisy Harmonic Prediction*.
+
+- Research ID: PRED-UNIVERSAL-01
+- Version: v1.0.0-RC1
+- ORCID: 0009-0007-0245-0426
+- [Hexagon 2612.01391v1](https://hexagonmath.org/2612.01391v1)
+
+## Research Scope
+
+Forbidden critical exponents, observation budgets, minimax harmonic prediction, and deterministic bounded errors.
+
+## Reproducibility
+
+The original computational archive is currently unavailable for public release.
+
+## Verification Scope
+
+Independent human expert peer review and formal proof verification remain outstanding.
+
+This work was primarily AI-generated.
+
+## License
+
+Manuscript: CC BY 4.0
+
+## Archive
+
+Zenodo DOI pending.
